@@ -4,7 +4,22 @@ A blockchain-based electronic voting system built on Ethereum using a **Commit-R
 
 > Built as an MTech academic project at Kaziranga University.
 
-![Decentralized Voting System](public/screenshot-main.png)
+## 📸 Screenshots
+
+### Admin Control Panel — Registering Phase
+The admin (contract owner) can start and end elections. During the registering phase, candidates are prepared and voters wait for the election to begin.
+
+![Admin Panel - Registering Phase](public/screenshot-admin-panel.png)
+
+### Voting Phase — Commit Your Vote
+Once the admin starts the election, voters can select a candidate and cryptographically commit their vote using a hash. The selected candidate is highlighted with a glowing cyan border.
+
+![Voting Phase](public/screenshot-voting-phase.png)
+
+### MetaMask Network Configuration
+The Hardhat local blockchain network is added to MetaMask for interacting with the smart contract. The app auto-configures this when you click "Connect MetaMask".
+
+![MetaMask Network Setup](public/screenshot-metamask-setup.png)
 
 ## ✨ Key Features
 
