@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build artifacts
+build/
+cache/
+artifacts/
+frontend/.next/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+frontend/.env.local
+frontend/.env.*.local
+
+# Lock files (optional — remove these lines if you want reproducible builds)
+package-lock.json
+frontend/package-lock.json
+
+# Logs
+*.log
+compile.log
+compile_out.txt
+hardhat_error.log
+gas-report.txt
+frontend/compile.log
+
+# TypeScript build info
+frontend/tsconfig.tsbuildinfo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
