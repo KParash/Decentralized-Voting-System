@@ -174,4 +174,4 @@ This project is licensed under the [MIT License](LICENSE).
 ## 👤 Author
 
 **KParash**  
-MTech, Kaziranga University  
+MTech,  Dayananda Sagar University
