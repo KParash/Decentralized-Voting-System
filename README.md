@@ -2,7 +2,7 @@
 
 A blockchain-based electronic voting system built on Ethereum using a **Commit-Reveal** cryptographic scheme. The system ensures tamper-proof, transparent, and anonymous voting through smart contracts deployed on a local Hardhat network with a modern Next.js frontend.
 
-> Built as an MTech academic project at Kaziranga University.
+> Built as an MTech academic project at Dayananda Sagar University.
 
 ## 📸 Screenshots
 
